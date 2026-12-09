@@ -22,6 +22,23 @@ Each folder has its own README covering its processing pipeline, expected input 
   ```
 - **R** (for `existing-system-study` only) with `data.table`, `ggplot2`, `scales`, `patchwork`, `viridis`, `igraph`, `ggraph` and `bit64`.
 
+## Citation
+
+If you use these scripts in your work, please cite the repository:
+
+> RISE Research Institutes of Sweden (2026). *SCREENS2: Eye-tracking, EEG and driving-data analysis scripts* [Computer software]. https://github.com/HFLab-RISE/SCREENS2
+
+```bibtex
+@software{screens2_scripts_2026,
+  author    = {{RISE Research Institutes of Sweden}},
+  title     = {{SCREENS2}: Eye-tracking, {EEG} and driving-data analysis scripts},
+  year      = {2026},
+  publisher = {GitHub},
+  url       = {https://github.com/HFLab-RISE/SCREENS2},
+  note      = {SCREENS2 project, Vinnova grant 2023-00755}
+}
+```
+
 ## License
 
 Released under the [MIT License](LICENSE). Copyright (c) 2026 RISE Research Institutes of Sweden AB.
