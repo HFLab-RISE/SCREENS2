@@ -1,0 +1,20 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data and outputs: never commit raw or processed participant data
+*.csv
+*.xlsx
+*.png
+!assets/**/*.png
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
