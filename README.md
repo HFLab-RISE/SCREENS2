@@ -8,7 +8,7 @@ No participant data is included in this repository. The scripts expect you to po
 
 | Folder | Study | Language |
 |---|---|---|
-| [`onroad-cms-vs-mirror/imotions-pipeline`](onroad-cms-vs-mirror/imotions-pipeline) | On-road study: preparing iMotions/Smart Eye exports, and AOI, dwell, glance, fixation and saccade analyses | R, Python |
+| [`existing-system-study`](existing-system-study) | Existing system study: preparing iMotions/Smart Eye exports, and AOI, dwell, glance, fixation and saccade analyses | R, Python |
 | [`onroad-cms-vs-mirror/eeg-gaze-analysis`](onroad-cms-vs-mirror/eeg-gaze-analysis) | On-road study comparing a camera-monitor system (CMS) with conventional mirrors: merging eye-tracking, EEG and GPS data, then glance, dwell, blink, pupil, workload and subjective analyses with statistics | Python |
 | [`simulator-study`](simulator-study) | Truck driving-simulator study: AOI glances and dwell time by intersection phase and risk, gaze distribution, driving events, and repeated-measures ANOVA | Python |
 
@@ -20,7 +20,7 @@ Each folder has its own README covering its processing pipeline, expected input 
   ```
   pip install -r requirements.txt
   ```
-- **R** (for `imotions-pipeline` only) with `data.table`, `ggplot2`, `scales`, `patchwork`, `viridis`, `igraph`, `ggraph` and `bit64`.
+- **R** (for `existing-system-study` only) with `data.table`, `ggplot2`, `scales`, `patchwork`, `viridis`, `igraph`, `ggraph` and `bit64`.
 
 ## License
 

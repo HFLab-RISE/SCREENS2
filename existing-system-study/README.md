@@ -1,4 +1,4 @@
-# On-road study: iMotions pipeline
+# Existing system study
 
 R and Python scripts that prepare eye-tracking data recorded with Smart Eye and exported from iMotions, then analyse it by area of interest (AOI): fixations, saccades, dwells, glances and gaze transitions.
 
