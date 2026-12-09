@@ -34,7 +34,7 @@
 library(data.table)
 library(tools)
 
-input_file <- "C:/path/to/Documents/iMotions/Export/Screens2 study/Sensor Data/p1w11d1dag_CX.csv"
+input_file <- "C:/path/to/Documents/iMotions/Export/Screens2 study/Sensor Data/participant01_CX.csv"
 
 dt <- fread(input_file)
 

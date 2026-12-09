@@ -17,14 +17,14 @@
 # - Quick exploratory data analysis
 # - Reducing processing time during script development
 #
-# Input:  Large eye tracking CSV file (e.g., p1w11d1dag.csv)
+# Input:  Large eye tracking CSV file (e.g., participant01.csv)
 # Output: Sample CSV file with 2000 rows (sample_2000.csv)
 # ========================================================================
 
 library(data.table)
 
 # === Step 1: Define input/output paths ===
-input_file <- "~/iMotions/Export/Screens2 study/SensorData/p1w11d1dag.csv"   # <-- Update this path
+input_file <- "~/iMotions/Export/Screens2 study/SensorData/participant01.csv"   # <-- Update this path
 output_file <- "~/iMotions/Export/Screens2 study/SensorData/output/sample/sample_2000.csv" # <-- Output sample
 
 # === Step 2: Find the line number where actual header starts (skip metadata lines starting with "#") ===

@@ -33,7 +33,7 @@
 library(data.table)
 library(tools)
 
-input_file <- "C:/path/to/Documents/iMotions/Export/Screens2 study/Sensor Data/p1w11d1dag.csv"
+input_file <- "C:/path/to/Documents/iMotions/Export/Screens2 study/Sensor Data/participant01.csv"
 
 columns_to_keep <- c(
   "Timestamp",

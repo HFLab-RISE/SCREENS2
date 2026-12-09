@@ -35,7 +35,7 @@ library(data.table)
 
 # === Step 1: Load the dataset ===
 # Adjust the path to your actual CSV file
-file_path <- "~/iMotions/Export/Screens2 study/SensorData/output/p1w11d1dag_CX_filtered_SaFi.csv"
+file_path <- "~/iMotions/Export/Screens2 study/SensorData/output/participant01_CX_filtered_SaFi.csv"
 dt <- fread(file_path)
 
 # === Step 2: Define AOI label mapping ===
