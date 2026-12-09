@@ -72,3 +72,7 @@ Input and output paths are set at the top of each script (`input_file`, `input_d
 ## Contributing
 
 Add new scripts under `scripts/`, or add assets under `assets/`, with a short header comment describing purpose, input and output. Never commit participant data. `.gitignore` excludes `*.csv`, `*.xlsx` and `*.png` by default.
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 RISE Research Institutes of Sweden AB.
