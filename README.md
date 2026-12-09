@@ -9,7 +9,7 @@ No participant data is included in this repository. The scripts expect you to po
 | Folder | Study | Language |
 |---|---|---|
 | [`existing-system-study`](existing-system-study) | Existing system study: preparing iMotions/Smart Eye exports, and AOI, dwell, glance, fixation and saccade analyses | R, Python |
-| [`onroad-cms-vs-mirror/eeg-gaze-analysis`](onroad-cms-vs-mirror/eeg-gaze-analysis) | On-road study comparing a camera-monitor system (CMS) with conventional mirrors: merging eye-tracking, EEG and GPS data, then glance, dwell, blink, pupil, workload and subjective analyses with statistics | Python |
+| [`onroad-cms-vs-mirror`](onroad-cms-vs-mirror) | On-road study comparing a camera-monitor system (CMS) with conventional mirrors: merging eye-tracking, EEG and GPS data, then glance, dwell, blink, pupil, workload and subjective analyses with statistics | Python |
 | [`simulator-study`](simulator-study) | Truck driving-simulator study: AOI glances and dwell time by intersection phase and risk, gaze distribution, driving events, and repeated-measures ANOVA | Python |
 
 Each folder has its own README covering its processing pipeline, expected input files and dependencies.
